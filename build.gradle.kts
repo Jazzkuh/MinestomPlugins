@@ -8,6 +8,10 @@ if (version == Project.DEFAULT_VERSION) version = "1.0-SNAPSHOT"
 
 repositories {
     mavenCentral()
+    // JitPack redirects mavenCentral() to a Google mirror that lags behind on fresh Minestom releases
+    maven("https://repo1.maven.org/maven2") {
+        content { includeGroup("net.minestom") }
+    }
     maven("https://jitpack.io")
 }
 
