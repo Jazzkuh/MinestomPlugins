@@ -3,8 +3,8 @@ plugins {
     `maven-publish`
 }
 
-group = "com.github.Jazzkuh"
-version = "1.0-SNAPSHOT"
+if (group.toString().isBlank()) group = "com.github.Jazzkuh"
+if (version == Project.DEFAULT_VERSION) version = "1.0-SNAPSHOT"
 
 repositories {
     mavenCentral()
