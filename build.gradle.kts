@@ -8,8 +8,9 @@ if (version == Project.DEFAULT_VERSION) version = "1.0-SNAPSHOT"
 
 repositories {
     mavenCentral()
-    // JitPack redirects mavenCentral() to a Google mirror that lags behind on fresh Minestom releases
-    maven("https://repo1.maven.org/maven2") {
+    // JitPack rewrites every Maven Central URL to a Google mirror that lags behind on fresh Minestom
+    // releases, so pull Minestom through PaperMC's Central proxy (a different host JitPack leaves alone)
+    maven("https://repo.papermc.io/repository/maven-public/") {
         content { includeGroup("net.minestom") }
     }
     maven("https://jitpack.io")
