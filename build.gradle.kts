@@ -29,7 +29,7 @@ dependencies {
     compileOnly("org.projectlombok:lombok:$lombokVersion")
     annotationProcessor("org.projectlombok:lombok:$lombokVersion")
 
-    compileOnly("net.minestom:minestom:2026.12.05a-26.2")
+    compileOnly("net.minestom:minestom:2026.12.17a-26.4.1")
     compileOnly("com.google.code.gson:gson:2.15.0")
 
     api("org.jetbrains.kotlin:kotlin-stdlib:2.5.0")
